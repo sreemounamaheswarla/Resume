@@ -1,286 +1,135 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>Sree Mouna Maheswarla Resume</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sree Mouna Maheswarla - Resume</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+      <main class="sheet">
+        <header class="header">
+          <h1>Sree Mouna Maheswarla</h1>
+          <p class="headline">Backend Software Engineer | AI Engineer</p>
+          <p class="contact contact-1">Chennai, India&nbsp;&nbsp;<span class="sep">|</span>&nbsp;&nbsp;+91 76708
+            72400&nbsp;&nbsp;<span class="sep">|</span>&nbsp;&nbsp;<a
+              href="mailto:maheswarlasreemouna@gmail.com">maheswarlasreemouna@gmail.com</a></p>
+          <p class="contact"><a
+              href="https://www.linkedin.com/in/sreemouna">linkedin.com/in/sreemouna</a>&nbsp;&nbsp;<span
+              class="sep">|</span>&nbsp;&nbsp;<a
+              href="https://github.com/sreemounamaheswarla">github.com/sreemounamaheswarla</a></p>
+        </header>
 
-<div class="resume">
-
-    <!-- HEADER -->
-
-    <header>
-
-        <h1 class="name">Sree Mouna Maheswarla</h1>
-
-        <p class="tagline">
-            Backend Engineer | Platform & AI Engineering Enthusiast
-        </p>
-
-        <div class="contact">
-
-            📍 Chennai, India |
-
-            ☎ 7670872400 |
-
-            ✉ maheswarlasreemouna@gmail.com
-
-            <br>
-
-            LinkedIn:
-            www.linkedin.com/in/sreemouna
-
-            |
-
-            GitHub:
-            github.com/sreemounamaheswarla
-
-            <br>
-
-            Portfolio:
-            portfolio-sreemouna.lovable.app
-
-        </div>
-
-        <div class="header-divider"></div>
-
-    </header>
-
-    <!-- MAIN CONTENT -->
-
-    <div class="main">
-
-        <!-- LEFT SECTION -->
-
-        <div class="left">
+        <section>
+          <h2>SUMMARY</h2>
+          <p class="summary">Backend engineer with 3+ years building and operating secure, event-driven, distributed
+            card-payments platforms (Java, Spring Boot, Kafka, AWS, Kubernetes). Strong track record of end-to-end
+            ownership, from on-call production support to leading a secure BFF. Hands-on AI enthusiast: built an agentic
+            SDLC toolkit and an LLM assistant; eager to build production-grade AI systems at scale.</p>
+        </section>
 
             <section>
-
-                <h2 class="section-title">
-                    PROFESSIONAL SUMMARY
-                </h2>
-
-                <p class="summary">
-
-                    Backend Engineer who grew from production support into building secure banking microservices and is now contributing to AI-assisted engineering initiatives focused on developer productivity and SDLC automation.
-
-                </p>
-
-            </section>
-
-            <section>
-
-                <h2 class="section-title">
-                    WORK EXPERIENCE
-                </h2>
-
-                <div class="job">
-
-                    <h3>
-                        Backend Engineer
-                    </h3>
-
-                    <p class="company">
-
-                        Fiserv |
-                        Aug 2023 – Present |
-                        Chennai, India
-
-                    </p>
-
-                    <ul>
-
-                        <li>
-                            Started in Production Support, monitoring customer-facing banking applications, performing incident investigation, RCA, and on-call operations using Splunk, Dynatrace, and application logs.
-                        </li>
-
-                        <li>
-                            Developed and maintained Backend-for-Frontend (BFF) services within a large-scale banking microservices ecosystem using Java 21, Spring Boot, OpenFeign, and OpenAPI.
-                        </li>
-
-                        <li>
-                            Implemented secure service-to-service communication including RSA decryption, Voltage encryption, and OTP/TOTP authentication workflows.
-                        </li>
-
-                        <li>
-                            Built Kafka producer/consumer integrations, webhook event workflows, reverse proxy services, and API mediation services involving authentication, routing, timeout handling, and legacy integrations.
-                        </li>
-
-                        <li>
-                            Designed dashboards, structured logging, tracing workflows, and alerting solutions using Splunk and Dynatrace; managed deployments using GitLab CI/CD, Docker, Kubernetes/OpenShift, Helm, ArgoCD, and AWS-hosted infrastructure.
-                        </li>
-
-                        <li>
-                            Proposed and developed an AI-assisted SDLC automation proof-of-concept using Python, GitHub Copilot Agents, Jira, and Confluence integrations.
-                        </li>
-
-                    </ul>
-
+              <h2>EXPERIENCE</h2>
+              <div class="role">
+                <div class="flex-row">
+                  <span class="role-company">Fiserv</span>
+                  <span>Chennai, India</span>
                 </div>
-
-            </section>
-
-            <section>
-
-                <h2 class="section-title">
-                    PERSONAL PROJECTS
-                </h2>
-
-                <div class="project">
-
-                    <h3>
-                        Reality Check – Digital Wellness Platform
-                    </h3>
-
-                    <p>
-
-                        Built an end-to-end web application with Spring Boot backend and React/Next.js frontend that transforms screen-time data into meaningful life reflections and productivity insights.
-
-                    </p>
-
-                    <p>
-
-                        Learned API design, frontend component architecture, backend integration, and planning for cloud deployment and database persistence.
-
-                    </p>
-
+                <div class="flex-row role-sub">
+                  <span>Backend Engineer</span>
+                  <span>Aug 2023 - Present</span>
                 </div>
+              </div>
 
-                <div class="project">
+              <h3>Vision Next: Cloud-Native Card Management Platform<span class="group-desc"> | Lead developer, BFF;
+                  mentored 2 associates</span></h3>
+              <ul>
+                <li><strong>BFF platform:</strong> Designed and led the Backend-for-Frontend of a cloud-agnostic,
+                  mainframe-successor card platform: 120 REST endpoints over ~20 microservices, incl. authorization
+                  switch, disputes and entitlements.</li>
+                <li><strong>Zero-trust authorization:</strong> Enforced Ping OAuth2 token, session and entitlement
+                  checks plus 6-role RBAC on every endpoint, layered with Istio/Envoy mesh policies; token-validation
+                  caching with logout invalidation.</li>
+                <li><strong>PCI data protection &amp; audit:</strong> Implemented PCI-DSS-aligned RSA decryption,
+                  Voltage format-preserving encryption and tokenization; integrated AOP-based audit events streamed to
+                  Kafka.</li>
+                <li><strong>Hardening &amp; quality:</strong> Remediated 50+ vulnerabilities, including a Spring Boot
+                  3-to-4 upgrade; reached 90%+ unit-test coverage using an AI test-generation agent.</li>
+              </ul>
 
-                    <h3>
-                        Engineering Portfolio
-                    </h3>
-
-                    <p>
-
-                        Designed and built an interactive developer portfolio using Lovable, showcasing backend systems, engineering workflows, AI experiments, projects, and career journey.
-
-                    </p>
-
-                </div>
-
-            </section>
-
-        </div>
-
-        <!-- RIGHT SECTION -->
-
-        <div class="right">
-
-            <section>
-
-                <h2 class="section-title">
-                    SKILLS
-                </h2>
-
-                <div class="skill-block">
-
-                    <b>Backend</b><br>
-
-                    Java 21 • Spring Boot • REST APIs • OpenFeign • OpenAPI/Swagger • Microservices • Kafka • SQL • PostgreSQL
-
-                </div>
-
-                <div class="skill-block">
-
-                    <b>Cloud & DevOps</b><br>
-
-                    AWS • Docker • Kubernetes • OpenShift • Helm • ArgoCD • GitLab CI/CD • Maven
-
-                </div>
-
-                <div class="skill-block">
-
-                    <b>Observability</b><br>
-
-                    Splunk • Dynatrace • RCA • Incident Management • Logging • Monitoring • OpenTelemetry
-
-                </div>
-
-                <div class="skill-block">
-
-                    <b>Security</b><br>
-
-                    RSA Encryption • Voltage Encryption • OAuth2 • OTP/TOTP Authentication
-
-                </div>
-
-                <div class="skill-block">
-
-                    <b>AI & Automation</b><br>
-
-                    GitHub Copilot • GitHub Copilot Agents • Prompt Engineering • Python Automation • SDLC Automation
-
-                </div>
-
-            </section>
-
-            <section>
-
-                <h2 class="section-title">
-                    ACHIEVEMENTS
-                </h2>
-
-                <ul class="side-list">
-
-                    <li>
-                        Selected for AI Centre of Excellence (COE) at Fiserv.
-                    </li>
-
-                    <li>
-                        Received Exceeds Expectations rating in 2025.
-                    </li>
-
-                    <li>
-                        Nominated for Trailblazer Award for two consecutive years.
-                    </li>
-
+                <h3>AI Engineering: Agentic SDLC Automation &amp; LLM Agent<span class="group-desc"> | tools adopted by
+                    30-40% of the engineering team</span></h3>
+                <ul>
+                  <li><strong>Agentic SDLC automation:</strong> Architected a Copilot Agent-Mode toolkit that takes a
+                    Jira/Confluence requirement through design, code, tests, review and build gates with human
+                    checkpoints; roughly halved per-endpoint development time.</li>
+                  <li><strong>Context engineering:</strong> Curbed context bloat and hallucination with phase-scoped
+                    instructions and a compact design summary; AST/dependency analysis aligns generated code with
+                    existing patterns; packaged as a VS Code extension.</li>
+                  <li><strong>LLM agent:</strong> Built the agent backend for the servicing UI chatbot: natural language
+                    to secured actions and answers across 120+ card, account and transaction APIs, via a custom
+                    tool-calling loop on an enterprise LLM gateway.</li>
                 </ul>
 
-            </section>
+                  <h3>Identity &amp; MFA<span class="group-desc"> | Contributed to design, development and security
+                      hardening of an OTP/TOTP MFA proxy over CIAM</span></h3>
 
-            <section>
+                  <h3>Kafka Event Streaming &amp; Cross-Region High Availability (HA/DR)</h3>
+                  <ul>
+                    <li><strong>HA/DR replication:</strong> Built Kafka-based replication keeping primary and
+                      hot-standby AWS regions in sync for the Vision Plus card host (authorization and card-management
+                      streams, both ways); reused for a fraud-detection feed.</li>
+                    <li><strong>Production reliability:</strong> Engineered ordered, at-least-once delivery
+                      (transactional producers, read-committed consumers, halt-on-failure); in sampled production
+                      traffic: 100% publish success, ~14 ms average and 33 ms p95 latency.</li>
+                  </ul>
 
-                <h2 class="section-title">
-                    EDUCATION
-                </h2>
+                    <h3>Production Support &amp; Observability</h3>
+                    <ul>
+                      <li>Handled on-call incidents and RCA for Vision Plus APIs (350+ TPS for the largest of 7-8
+                        clients); built 5+ Splunk dashboards with per-hop timing and alerts, saving up to 4 hours a
+                        week.</li>
+                    </ul>
+                </section>
 
-                <div class="education">
+                <section>
+                  <h2>TECHNICAL SKILLS</h2>
+                  <div class="kv-row"><span class="kv-label">Backend:</span><span class="kv-value">Java 21, Python, SQL;
+                      Spring Boot, Kafka, microservices, REST/OpenAPI, OpenFeign, PostgreSQL</span></div>
+                  <div class="kv-row"><span class="kv-label">Practices:</span><span class="kv-value">Idempotent APIs,
+                      contract-first OpenAPI, caching, event-driven architecture, Agile/Scrum</span></div>
+                  <div class="kv-row"><span class="kv-label">Security:</span><span class="kv-value">OAuth2, Ping
+                      Identity, RBAC, PCI-DSS, RSA/Voltage encryption, OTP/TOTP</span></div>
+                  <div class="kv-row"><span class="kv-label">Cloud:</span><span class="kv-value">AWS (MSK, EC2), Docker,
+                      Kubernetes/OpenShift, Helm, secrets management</span></div>
+                  <div class="kv-row"><span class="kv-label">DevOps:</span><span class="kv-value">GitLab CI/CD, Argo CD
+                      (GitOps), SonarQube, Fortify, Splunk, Dynatrace, OpenTelemetry tracing</span></div>
+                  <div class="kv-row"><span class="kv-label">AI &amp; LLMs:</span><span class="kv-value">LLM
+                      tool-calling, agents, RAG, embeddings, prompt/context engineering, guardrails, GitHub
+                      Copilot</span></div>
+                </section>
 
-                    <h3>
-                        B.E. Electronics & Communication Engineering
-                    </h3>
+                <section>
+                  <h2>EDUCATION</h2>
+                  <div class="flex-row">
+                    <span class="edu-degree">B.E., Electronics &amp; Communication Engineering</span>
+                    <span>2018 - 2022</span>
+                  </div>
+                  <div class="flex-row">
+                    <span>RMK College of Engineering and Technology</span>
+                    <span>CGPA: 9.01/10</span>
+                  </div>
+                </section>
 
-                    <p>
-
-                        RMK College of Engineering and Technology
-
-                        <br>
-
-                        Chennai
-
-                        |
-
-                        2018 – 2022
-
-                        |
-
-                        CGPA: 9.01 / 10
-
-                    </p>
-
-                </div>
-
-            </section>
-
-        </div>
-
-    </div>
-
-</div>
-
+  <section>
+    <h2>RECOGNITION &amp; CERTIFICATIONS</h2>
+    <div class="kv-row"><span class="kv-label">Recognition:</span><span class="kv-value">Selected for AI Centre of
+        Excellence; Exceeds Expectations (2025); Trailblazer nominee (2 yrs)</span></div>
+    <div class="kv-row"><span class="kv-label">Certifications:</span><span class="kv-value">AI Fluency: Framework &amp;
+        Foundations; Claude 101; Google AI Professional Certificate (in progress)</span></div>
+  </section>
+  </main>
 </body>
+
 </html>
